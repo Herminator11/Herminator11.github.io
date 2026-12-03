@@ -15,7 +15,7 @@ cover:
     ko: "예정 경기와 최근 결과가 있는 시작 화면"
   focal: [0.5, 0.3]
 stack: [TypeScript, Next.js, Prisma, SQLite, TanStack Query, Tailwind CSS, Python]
-links: {}
+links: { github: "https://github.com/Herminator11/vct-dashboard" }
 gallery:
   - type: image
     src: ./media/01-home.png
