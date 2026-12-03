@@ -1,0 +1,38 @@
+slug: vct-dashboard
+date: "2026-06"
+categories: [web, university]
+featured: false
+ai: true
+note:
+  en: "Personal, non-commercial project, not affiliated with Riot Games or vlr.gg. Data comes from vlr.gg through the open-source scraper vlrggapi by Andre Saddler (MIT). Team and event logos in the screenshots belong to their rights holders."
+  de: "Privates, nicht kommerzielles Projekt ohne Verbindung zu Riot Games oder vlr.gg. Die Daten stammen von vlr.gg über den Open-Source-Scraper vlrggapi von Andre Saddler (MIT). Team- und Event-Logos in den Screenshots gehören ihren Rechteinhabern."
+  ko: "Riot Games 및 vlr.gg와 무관한 개인·비상업 프로젝트입니다. 데이터는 Andre Saddler의 오픈소스 스크레이퍼 vlrggapi(MIT)를 통해 vlr.gg에서 가져옵니다. 스크린샷의 팀·대회 로고는 각 권리자의 것입니다."
+cover:
+  src: ./media/01-home.png
+  alt:
+    en: "Home page with upcoming matches and latest results"
+    de: "Startseite mit kommenden Matches und letzten Ergebnissen"
+    ko: "예정 경기와 최근 결과가 있는 시작 화면"
+  focal: [0.5, 0.3]
+stack: [TypeScript, Next.js, Prisma, SQLite, TanStack Query, Tailwind CSS, Python]
+links: {}
+gallery:
+  - type: image
+    src: ./media/01-home.png
+    alt:
+      en: "Home page with upcoming matches and latest results"
+      de: "Startseite mit kommenden Matches und letzten Ergebnissen"
+      ko: "예정 경기와 최근 결과가 있는 시작 화면"
+  - type: image
+    src: ./media/02-events.png
+    alt:
+      en: "Overview of the tournaments by region"
+      de: "Übersicht der Turniere nach Region"
+      ko: "지역별 대회 목록"
+  - type: image
+    src: ./media/03-teams.png
+    alt:
+      en: "Team list with a region filter"
+      de: "Teamliste mit Regionenfilter"
+      ko: "지역 필터가 있는 팀 목록"
+placeholder: false
